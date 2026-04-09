@@ -22,7 +22,7 @@ This project showcases a lightweight product demo focused on:
 - vercel.json — Vercel configuration
 
 ## Live Demo
-Add your deployed Vercel URL here after launch.
+mentasocial.vercel.app
 
 ## Product Goal
 The idea behind MentaSocial is to create a safer and more emotionally intelligent social experience for users discussing mental health topics.
