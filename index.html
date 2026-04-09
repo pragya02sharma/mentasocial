@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MentaSocial | Safe mental wellness community</title>
+  <meta name="description" content="MentaSocial is a mental wellness social platform focused on anonymous support, positive engagement, AI-assisted moderation, and meaningful community discovery." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="hero">
+      <nav class="nav">
+        <div class="brand">
+          <div class="brand-mark">M</div>
+          <span>MentaSocial</span>
+        </div>
+        <div class="nav-actions">
+          <a href="#features">Features</a>
+          <a href="#feed">Demo Feed</a>
+          <a href="#about">Why it matters</a>
+        </div>
+      </nav>
+
+      <div class="hero-grid">
+        <section class="hero-copy">
+          <span class="eyebrow">Mental wellness, reimagined</span>
+          <h1>A safer social space for honest conversations and positive support.</h1>
+          <p>
+            MentaSocial is a product concept built to reduce the friction, negativity, and emotional exposure
+            users often face on traditional social platforms. It blends anonymous sharing, supportive discovery,
+            and AI-powered sentiment guidance to make mental wellness conversations feel safer and more meaningful.
+          </p>
+          <div class="cta-row">
+            <button class="primary-btn" id="openComposer">Try the demo</button>
+            <a class="secondary-btn" href="#case-study">View product highlights</a>
+          </div>
+          <div class="metric-row">
+            <article>
+              <strong>40%</strong>
+              <span>Higher engagement from personalized content journeys</span>
+            </article>
+            <article>
+              <strong>3</strong>
+              <span>Core trust layers: anonymity, moderation, relevance</span>
+            </article>
+            <article>
+              <strong>AI</strong>
+              <span>Sentiment-aware feed and safe-content nudges</span>
+            </article>
+          </div>
+        </section>
+
+        <section class="hero-card">
+          <div class="phone-frame">
+            <div class="phone-header">
+              <span></span><span></span><span></span>
+            </div>
+            <div class="phone-content">
+              <div class="welcome-card">
+                <p class="welcome-label">Today’s mood check-in</p>
+                <h3>You’re not alone.</h3>
+                <p>Explore calm conversations, supportive reflections, and communities that meet you where you are.</p>
+              </div>
+              <div class="mini-feed-card">
+                <div class="mini-feed-tag">Trending support circle</div>
+                <h4>How do you reset after an overwhelming day?</h4>
+                <p>248 people found comfort in this thread today.</p>
+              </div>
+              <div class="sentiment-card">
+                <div>
+                  <span>Supportive sentiment</span>
+                  <strong>92%</strong>
+                </div>
+                <div>
+                  <span>Low-toxicity design</span>
+                  <strong>Enabled</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </header>
+
+    <main>
+      <section class="section" id="features">
+        <div class="section-heading">
+          <span class="section-kicker">Product pillars</span>
+          <h2>Built around emotional safety, relevance, and trust.</h2>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <h3>Anonymous sharing</h3>
+            <p>Users can express vulnerable thoughts without the pressure of identity exposure, reducing hesitation to open up.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Sentiment-aware moderation</h3>
+            <p>AI-assisted sentiment analysis flags harmful tone patterns and gently nudges the experience toward supportive interactions.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Meaningful discovery</h3>
+            <p>Summarized conversations and relevance signals help users find discussions that feel useful, not overwhelming.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section demo-section" id="feed">
+        <div class="section-heading left-align">
+          <span class="section-kicker">Interactive prototype</span>
+          <h2>Demo a positive, anonymous support feed.</h2>
+          <p>Add your own anonymous thought and see how MentaSocial classifies the sentiment in real time.</p>
+        </div>
+
+        <div class="demo-grid">
+          <section class="composer-card">
+            <label for="postInput">Share anonymously</label>
+            <textarea id="postInput" rows="6" placeholder="Write a thought, reflection, or feeling..."></textarea>
+            <div class="composer-actions">
+              <button class="primary-btn" id="publishBtn">Publish post</button>
+              <button class="ghost-btn" id="clearBtn">Clear</button>
+            </div>
+            <div class="helper-text">This demo uses browser storage only. No content leaves your device.</div>
+          </section>
+
+          <section class="feed-card">
+            <div class="feed-header">
+              <div>
+                <span class="section-kicker">Community feed</span>
+                <h3>Supportive conversations</h3>
+              </div>
+              <button class="ghost-btn small" id="resetFeedBtn">Reset demo</button>
+            </div>
+            <div id="feedList" class="feed-list"></div>
+          </section>
+        </div>
+      </section>
+
+      <section class="section case-study" id="case-study">
+        <div class="section-heading">
+          <span class="section-kicker">PM-ready positioning</span>
+          <h2>Why this product concept stands out.</h2>
+        </div>
+        <div class="case-grid">
+          <article>
+            <h3>Problem</h3>
+            <p>Traditional social apps often amplify negativity and make mental health conversations feel risky, public, and exhausting.</p>
+          </article>
+          <article>
+            <h3>Target users</h3>
+            <p>Students and young professionals looking for private, emotionally safe, and genuinely supportive interactions.</p>
+          </article>
+          <article>
+            <h3>Solution</h3>
+            <p>A sentiment-aware, anonymous community that uses AI to elevate meaningful conversations and reduce harmful exposure.</p>
+          </article>
+          <article>
+            <h3>Success metrics</h3>
+            <p>Engagement rate, repeat sessions, post completion rate, positive interaction ratio, and moderation intervention rate.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section about-section" id="about">
+        <div class="about-card">
+          <div>
+            <span class="section-kicker">Founder’s lens</span>
+            <h2>Designed as a product, not just a project.</h2>
+            <p>
+              MentaSocial was shaped around a clear user problem: people need a supportive digital environment for mental wellness conversations
+              without the noise, toxicity, and self-consciousness of traditional platforms. The product combines empathy-led design,
+              trust-first UX, and measurable product outcomes.
+            </p>
+          </div>
+          <div class="tag-cluster">
+            <span>Anonymous interaction</span>
+            <span>AI moderation</span>
+            <span>Personalized discovery</span>
+            <span>Positive engagement loops</span>
+            <span>Mental wellness UX</span>
+            <span>Product-led storytelling</span>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <template id="postTemplate">
+    <article class="post-card">
+      <div class="post-topline">
+        <span class="anonymous-pill">Anonymous</span>
+        <span class="sentiment-pill"></span>
+      </div>
+      <p class="post-body"></p>
+      <div class="post-footer">
+        <span class="summary-label"></span>
+      </div>
+    </article>
+  </template>
+
+  <script src="app.js"></script>
+</body>
+</html>
