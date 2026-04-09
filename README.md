@@ -1,29 +1,28 @@
 # MentaSocial
 
-A polished, static demo for **MentaSocial** — a mental wellness social platform concept designed around anonymous sharing, supportive interactions, and sentiment-aware discovery.
+MentaSocial is a mental wellness social platform concept designed around anonymous sharing, supportive interactions, and sentiment-aware discovery.
+
+## Overview
+This project showcases a lightweight product demo focused on:
+- anonymous posting
+- positive and supportive interaction design
+- sentiment-aware discovery
+- clean, accessible interface design
+
+## Tech Stack
+- HTML
+- CSS
+- JavaScript
+- localStorage
 
 ## Files
-- `index.html` - landing page + demo feed
-- `styles.css` - UI styling
-- `app.js` - interactive anonymous posting demo using localStorage
-- `vercel.json` - minimal Vercel config
+- index.html — landing page and demo feed
+- styles.css — UI styling
+- app.js — interactive anonymous posting demo
+- vercel.json — Vercel configuration
 
-## Deploy to Vercel
+## Live Demo
+Add your deployed Vercel URL here after launch.
 
-### Option 1: Deploy with GitHub
-1. Create a new GitHub repository.
-2. Upload these files.
-3. Import the repository into Vercel.
-4. Vercel will detect it as a static site and deploy it.
-
-### Option 2: Deploy with Vercel CLI
-1. Install the CLI:
-   `npm i -g vercel`
-2. From this project folder, run:
-   `vercel`
-3. Follow the prompts to create and deploy the project.
-4. For production, run:
-   `vercel --prod`
-
-## Notes
-This is intentionally lightweight so it is fast to deploy and easy to customize for portfolio, resume, or demo links.
+## Product Goal
+The idea behind MentaSocial is to create a safer and more emotionally intelligent social experience for users discussing mental health topics.
